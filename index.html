@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Mahsulot Katalogi</h1>
+      <form>
+        <select id="narsa">
+          <option value="All">All</option>
+          <option value="men's clothing">Men's Clothing</option>
+          <option value="women's clothing">Women's Clothing</option>
+          <option value="jewelery">Jewelery</option>
+          <option value="electronics">Electronics</option>
+        </select>
+        <select id="price">
+          <option value="osish">O'sidh tartibida</option>
+          <option value="kamayish">Kamayish tartibida</option>
+        </select>
+        <input placeholder="Mahsulot qidirish..." type="search" />
+      </form>
+      <button class="dl">🔆</button>
+    </header>
+
+    <main>
+      <section class="sec1">
+        <div id="loader-block">
+          <span class="loader"></span>
+          <h2 class="error"></h2>
+        </div>
+      </section>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
